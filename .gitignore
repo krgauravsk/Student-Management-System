@@ -1,0 +1,14 @@
+# Backend ignored files
+backend/target/
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+# Frontend ignored files
+frontend/node_modules/
+frontend/dist/
+
+# System / IDE ignored files
+.DS_Store
+.idea/
+.vscode/
+*.iml
